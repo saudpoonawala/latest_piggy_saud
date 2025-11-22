@@ -1,0 +1,11 @@
+{
+  "default_user": {
+    "connected": true,
+    "bank_name": "scotiabank"
+  },
+  "saudpoonz@gmail.com": {
+    "connected": true,
+    "bank_name": "CIBC",
+    "connection_date": "2025-11-22T18:05:30.048471"
+  }
+}

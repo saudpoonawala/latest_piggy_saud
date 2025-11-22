@@ -1,0 +1,26 @@
+# requirements.txt - Python dependencies
+
+# Core framework
+streamlit>=1.29.0
+
+# PDF processing
+PyPDF2>=3.0.0
+pdfplumber>=0.11.0
+
+# AI/ML
+google-generativeai>=0.3.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+altair>=5.0.0
+
+# Optional: Animation support
+streamlit-lottie>=0.0.5
+requests>=2.31.0
+
+# Date/time utilities
+python-dateutil>=2.8.0
